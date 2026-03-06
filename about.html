@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mansa Mata Temple</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:serif;
+}
+
+body{
+background:#8B0000;
+color:white;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 30px;
+background:rgba(0,0,0,0.6);
+z-index:1000;
+}
+
+.logo{
+font-size:24px;
+color:#FFD700;
+font-weight:bold;
+}
+
+.hamburger{
+font-size:30px;
+cursor:pointer;
+}
+
+/* SIDE MENU */
+
+.menu{
+position:fixed;
+top:0;
+right:-260px;
+width:260px;
+height:100%;
+background:#5c0000;
+display:flex;
+flex-direction:column;
+padding-top:80px;
+transition:0.4s;
+}
+
+.menu.active{
+right:0;
+}
+
+.menu a{
+color:white;
+text-decoration:none;
+padding:20px;
+font-size:18px;
+border-bottom:1px solid rgba(255,255,255,0.2);
+}
+
+.menu a:hover{
+background:#7a0000;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:
+linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+url("temple.jpeg");
+background-size:cover;
+background-position:center 30%;
+}
+
+/* HERO TEXT */
+
+.hero-text h1{
+font-size:clamp(40px,8vw,80px);
+color:#FFD700;
+letter-spacing:4px;
+animation:glow 3s infinite alternate;
+}
+
+.hero-text p{
+font-size:20px;
+margin-top:10px;
+}
+
+/* GLOW */
+
+@keyframes glow{
+
+0%{
+text-shadow:0 0 5px #ffd700;
+}
+
+100%{
+text-shadow:
+0 0 10px #ffd700,
+0 0 25px #ffcc00,
+0 0 40px #ffaa00;
+}
+
+}
+
+/* ABOUT */
+
+.about{
+max-width:1100px;
+margin:120px auto;
+padding:40px;
+display:flex;
+flex-wrap:wrap;
+gap:40px;
+align-items:center;
+}
+
+.about-text{
+flex:1;
+}
+
+.about-text h2{
+font-size:36px;
+color:#FFD700;
+margin-bottom:20px;
+}
+
+.about-text p{
+font-size:17px;
+line-height:1.7;
+margin-bottom:15px;
+}
+
+.about-img{
+flex:1;
+}
+
+.about-img img{
+width:100%;
+border-radius:10px;
+}
+
+/* MOBILE */
+
+@media(max-width:800px){
+
+.about{
+flex-direction:column;
+text-align:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">Mansa Mata</div>
+
+<div class="hamburger" id="hamburger">
+☰
+</div>
+
+</nav>
+
+<!-- SIDE MENU -->
+
+<div class="menu" id="menu">
+
+<a href="./index.html">Home</a>
+<a href="./about.html">About</a>
+<a href="./H.html">History</a>
+
+</div>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Mansa Mata</h1>
+<p>The Divine Power of Faith</p>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about">
+
+<div class="about-text">
+
+<h2>About Mansa Mata Temple</h2>
+
+<p>
+The sacred Mansa Mata Temple is located in the Lahru/Darkati area of
+Jawali in Kangra district of Himachal Pradesh. Surrounded by hills
+and peaceful nature, the temple attracts devotees seeking blessings
+and spiritual peace.
+</p>
+
+<p>
+The temple is regarded as a Swayambhu (self-manifested) shrine,
+which means the divine presence of the Goddess is believed to
+have appeared naturally.
+</p>
+
+<p>
+According to legend, Goddess Mansa is believed to be the daughter
+of Lord Shiva and Goddess Parvati and the sister of Vasuki Nag.
+Devotees visit the temple with prayers and wishes believing the
+Goddess blesses them with protection and fulfillment of their prayers.
+</p>
+
+</div>
+
+<div class="about-img">
+
+<img src="temple.jpeg" alt="Mansa Mata Temple">
+
+</div>
+
+</section>
+
+<script>
+
+const menu = document.getElementById("menu");
+const icon = document.getElementById("hamburger");
+
+icon.addEventListener("click", function(){
+
+menu.classList.toggle("active");
+
+if(menu.classList.contains("active")){
+icon.innerHTML="✖";
+}else{
+icon.innerHTML="☰";
+}
+
+});
+
+</script>
+
+</body>
+</html>

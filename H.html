@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>History | Mansa Mata Temple</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:serif;
+}
+
+body{
+background:#8B0000;
+color:white;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 30px;
+background:rgba(0,0,0,0.6);
+z-index:1000;
+}
+
+.logo{
+font-size:24px;
+color:#FFD700;
+font-weight:bold;
+}
+
+.hamburger{
+font-size:30px;
+cursor:pointer;
+}
+
+/* SIDE MENU */
+
+.menu{
+position:fixed;
+top:0;
+right:-260px;
+width:260px;
+height:100%;
+background:#5c0000;
+display:flex;
+flex-direction:column;
+padding-top:80px;
+transition:0.4s;
+}
+
+.menu.active{
+right:0;
+}
+
+.menu a{
+color:white;
+text-decoration:none;
+padding:20px;
+font-size:18px;
+border-bottom:1px solid rgba(255,255,255,0.2);
+}
+
+.menu a:hover{
+background:#7a0000;
+}
+
+/* PAGE HEADER */
+
+.header{
+height:60vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:
+linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+url("temple.jpeg");
+background-size:cover;
+background-position:center 35%;
+}
+
+.header h1{
+font-size:clamp(40px,7vw,70px);
+color:#FFD700;
+letter-spacing:3px;
+}
+
+/* HISTORY SECTION */
+
+.history{
+max-width:1000px;
+margin:120px auto;
+padding:40px;
+line-height:1.8;
+font-size:18px;
+}
+
+.history p{
+margin-bottom:20px;
+}
+
+/* MOBILE */
+
+@media(max-width:800px){
+
+.history{
+padding:25px;
+font-size:17px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">Mansa Mata</div>
+
+<div class="hamburger" id="hamburger">
+☰
+</div>
+
+</nav>
+
+<!-- SIDE MENU -->
+
+<div class="menu" id="menu">
+
+<a href="./index.html">Home</a>
+<a href="./about.html">About</a>
+<a href="./H.html">History</a>
+
+</div>
+
+<!-- HEADER -->
+
+<section class="header">
+
+<h1>Temple History</h1>
+
+</section>
+
+<!-- HISTORY -->
+
+<section class="history">
+
+<p>
+The sacred Mansa Mata Temple located in the Jawali region of Kangra district
+in Himachal Pradesh is believed by devotees to be a very ancient and
+spiritually powerful place of worship.
+</p>
+
+<p>
+According to local tradition, the idol of Goddess Mansa Mata originally came
+from one of the sacred Shakti Peeths of Haridwar. The idol was being carried
+by devotees on a journey towards Trilokpur.
+</p>
+
+<p>
+During the journey, the Goddess is believed to have declared that wherever
+the idol would be placed on the ground during travel, that place would
+become her permanent abode.
+</p>
+
+<p>
+While traveling through the Jawali region, the devotees decided to take rest.
+During this rest, the idol was placed on the ground from their shoulders.
+It is believed that at that moment the Goddess chose that very location
+as her permanent place of residence. From that moment, the site became
+the sacred place where the temple now stands.
+</p>
+
+<p>
+According to this belief, the Goddess also stated that the idols placed
+at Trilokpur should be brought to this location and touched with the
+main idol. By doing so, the divine presence of the Goddess would also
+remain in Trilokpur.
+</p>
+
+<p>
+Over time, the temple became an important place of faith for the people
+of the surrounding villages. Devotees visit the temple to seek blessings,
+peace, and fulfillment of their wishes. Even today, the temple stands as
+a symbol of devotion, tradition, and spiritual heritage for the region.
+</p>
+
+</section>
+
+<script>
+
+const menu = document.getElementById("menu");
+const icon = document.getElementById("hamburger");
+
+icon.addEventListener("click", function(){
+
+menu.classList.toggle("active");
+
+if(menu.classList.contains("active")){
+icon.innerHTML="✖";
+}else{
+icon.innerHTML="☰";
+}
+
+});
+
+</script>
+
+</body>
+</html>
